@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GreenSteps | Environmental NGO in Mumbai</title>
+<meta name="claude:search" content="A sample website for GreenSteps, a student-led environmental NGO in Mumbai. Visitors can read about the group, see its services and try the volunteer form. Green and white design.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#14302a;--green:#1f7a4d;--soft:#e8f3ea;--lime:#c9e265;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1f1a;--ink:#eaf4ec;--green:#6fce98;--soft:#18302a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1f1a;--ink:#eaf4ec;--green:#6fce98;--soft:#18302a;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.6rem,8vw,5rem)}
+h2{font-size:2rem;margin-bottom:1rem}
+nav,section,footer{padding:1.2rem max(6vw,calc((100% - 960px)/2))}
+nav{display:flex;flex-wrap:wrap;gap:1.2rem}
+nav b{margin-right:auto;color:var(--green)}
+a{color:inherit;text-decoration:none;font-weight:600}
+section{padding-top:4rem;padding-bottom:4rem}
+.alt{background:var(--soft)}
+p{max-width:62ch}
+.btn{display:inline-block;background:var(--lime);color:#14302a;border:0;border-radius:99px;padding:.8rem 1.6rem;font:600 1rem Figtree,sans-serif;cursor:pointer;margin-top:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
+.grid div{border-top:4px solid var(--green);padding-top:.8rem}
+input,textarea{display:block;width:100%;max-width:440px;margin-top:.8rem;padding:.8rem;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--green);border-radius:8px}
+footer{font-size:.85rem;background:#0d3b2a;color:#fff}
+footer{padding-top:2rem;padding-bottom:2rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:2;box-shadow:0 2px 12px #0002}
+section{scroll-margin-top:3rem}
+#home{position:relative;overflow:hidden;background:linear-gradient(135deg,#0d3b2a,#1f7a4d);color:#fff;padding-top:7rem;padding-bottom:7rem}
+#home>*{position:relative}
+#home h1{margin-bottom:1rem}
+#home::before,#home::after{content:'';position:absolute;border-radius:50% 0 50% 0;background:#c9e265}
+#home::before{width:340px;height:340px;right:-60px;top:-40px;opacity:.9}
+#home::after{width:200px;height:200px;right:180px;bottom:-70px;opacity:.35}
+@media (max-width:700px){#home::before{opacity:.2}}
+.btn{transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.grid{gap:1.2rem}
+.grid div{background:var(--bg);border:0;border-radius:20px 4px 20px 4px;padding:1.5rem;transition:transform .2s}
+.grid div:hover{transform:translateY(-6px)}
+.grid span{display:block;font-size:2.4rem;margin-bottom:.6rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.band{background:#c9e265;color:#14302a;text-align:center}
+.band p{margin:auto}
+</style>
+</head>
+<body>
+<nav><b>GreenSteps</b><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+<section id="home" class="alt">
+<h1>Small steps.<br>A greener Mumbai.</h1>
+<p>We are a student-led group working for cleaner streets, more trees and less waste.</p>
+<a class="btn" href="#contact">Join us</a>
+</section>
+<section id="about">
+<h2>About us</h2>
+<p>GreenSteps began with a simple idea: students can improve their own neighbourhoods. Our mission is to turn concern for the environment into regular local action.</p>
+<p style="margin-top:1rem">Our vision is a city where every resident takes part in keeping it green.</p>
+</section>
+<section id="services" class="alt">
+<h2>Our services</h2>
+<div class="grid">
+<div><span aria-hidden="true">🌳</span><h3>Tree plantation</h3><p>Weekend drives to plant and care for native trees.</p></div>
+<div><span aria-hidden="true">🧹</span><h3>Clean-up campaigns</h3><p>Volunteer teams clearing beaches, parks and lanes.</p></div>
+<div><span aria-hidden="true">🏫</span><h3>School workshops</h3><p>Hands-on sessions on waste sorting and water saving.</p></div>
+<div><span aria-hidden="true">♻️</span><h3>E-waste collection</h3><p>Collection points for old phones, cables and batteries.</p></div>
+</div>
+</section>
+<section class="band">
+<h2>One weekend can make a difference</h2>
+<p>Bring a friend to our next drive. No experience needed.</p>
+</section>
+<section id="contact">
+<h2>Volunteer with us</h2>
+<form id="f" action="https://formspree.io/f/mqpbjalq" method="POST">
+<input name="name" required placeholder="Your name" aria-label="Your name">
+<input name="email" required type="email" placeholder="Email" aria-label="Email">
+<textarea name="message" required rows="3" placeholder="How would you like to help?" aria-label="Message"></textarea>
+<button class="btn">Send message</button>
+<p id="ok" role="status"></p>
+</form>
+</section>
+<footer>GreenSteps is a sample organisation created for a website design task.</footer>
+<script>
+const show=()=>{const h=location.hash.slice(1);const v=['about','services','contact'].includes(h)?h:'home';document.querySelectorAll('section').forEach(s=>s.hidden=(s.id||'home')!==v);scrollTo(0,0)};
+addEventListener('hashchange',show);
+show();
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,ok=document.getElementById('ok');ok.textContent='Sending...';try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});if(!r.ok)throw 0;f.reset();ok.textContent='Thank you! Your message has been sent.'}catch{ok.textContent='Sorry, your message could not be sent. Please try again.'}})
+</script>
+</body>
+</html>
